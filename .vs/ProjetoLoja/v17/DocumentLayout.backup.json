@@ -1,0 +1,364 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\views\\carrinho\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\views\\carrinho\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\controllers\\carrinhocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\controllers\\carrinhocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\wwwroot\\js\\site.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\repositorio\\produtorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\repositorio\\produtorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\repositorio\\pedidorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\repositorio\\pedidorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\repositorio\\carrinhorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\repositorio\\carrinhorepositorio.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\models\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\models\\itempedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\models\\itemcarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\models\\itemcarrinho.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\controllers\\produtocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\models\\pedido.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\controllers\\pedidocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\models\\produto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|c:\\users\\nascimento\\onedrive\\\u00E1rea de trabalho\\projetoloja-main\\projetoloja\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{224F34F7-D7E4-426B-8FC2-C60816C38AB9}|ProjetoLoja\\ProjetoLoja.csproj|solutionrelative:projetoloja\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "ProjetoLoja\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\wwwroot\\css\\site.css*",
+              "RelativeToolTip": "ProjetoLoja\\wwwroot\\css\\site.css*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-09-16T21:33:49.976Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "site.js",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\wwwroot\\js\\site.js",
+              "RelativeDocumentMoniker": "ProjetoLoja\\wwwroot\\js\\site.js",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\wwwroot\\js\\site.js",
+              "RelativeToolTip": "ProjetoLoja\\wwwroot\\js\\site.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-09-16T21:24:52.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CarrinhoController.cs",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Controllers\\CarrinhoController.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Controllers\\CarrinhoController.cs",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Controllers\\CarrinhoController.cs",
+              "RelativeToolTip": "ProjetoLoja\\Controllers\\CarrinhoController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowAEAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:39:01.749Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ItemPedido.cs",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Models\\ItemPedido.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Models\\ItemPedido.cs",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Models\\ItemPedido.cs",
+              "RelativeToolTip": "ProjetoLoja\\Models\\ItemPedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:40:12.167Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Pedido.cs",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Models\\Pedido.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Models\\Pedido.cs",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Models\\Pedido.cs",
+              "RelativeToolTip": "ProjetoLoja\\Models\\Pedido.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:40:26.972Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CarrinhoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Repositorio\\CarrinhoRepositorio.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Repositorio\\CarrinhoRepositorio.cs",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Repositorio\\CarrinhoRepositorio.cs",
+              "RelativeToolTip": "ProjetoLoja\\Repositorio\\CarrinhoRepositorio.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAowAIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:41:31.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Views\\Carrinho\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Views\\Carrinho\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Views\\Carrinho\\Index.cshtml",
+              "RelativeToolTip": "ProjetoLoja\\Views\\Carrinho\\Index.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAAADgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-10T11:13:25.64Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "PedidoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Repositorio\\PedidoRepositorio.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Repositorio\\PedidoRepositorio.cs",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Repositorio\\PedidoRepositorio.cs",
+              "RelativeToolTip": "ProjetoLoja\\Repositorio\\PedidoRepositorio.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:41:54.269Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ProdutoRepositorio.cs",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Repositorio\\ProdutoRepositorio.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Repositorio\\ProdutoRepositorio.cs",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Repositorio\\ProdutoRepositorio.cs",
+              "RelativeToolTip": "ProjetoLoja\\Repositorio\\ProdutoRepositorio.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAUAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:42:09.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Controllers\\CheckoutController.cs",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "ProjetoLoja\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-16T21:13:20.665Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Views\\Checkout\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Views\\Checkout\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Views\\Checkout\\Index.cshtml*",
+              "RelativeToolTip": "ProjetoLoja\\Views\\Checkout\\Index.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T21:14:05.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ItemCarrinho.cs",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Models\\ItemCarrinho.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Models\\ItemCarrinho.cs",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Models\\ItemCarrinho.cs",
+              "RelativeToolTip": "ProjetoLoja\\Models\\ItemCarrinho.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:39:57.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProdutoController.cs",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Controllers\\ProdutoController.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Controllers\\ProdutoController.cs",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Controllers\\ProdutoController.cs",
+              "RelativeToolTip": "ProjetoLoja\\Controllers\\ProdutoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:38:32.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "ProjetoLoja\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-16T17:03:46.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "ProjetoLoja\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:01:48.028Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "PedidoController.cs",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Controllers\\PedidoController.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Controllers\\PedidoController.cs",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Controllers\\PedidoController.cs",
+              "RelativeToolTip": "ProjetoLoja\\Controllers\\PedidoController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:39:21.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Program.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Program.cs",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Program.cs",
+              "RelativeToolTip": "ProjetoLoja\\Program.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAIBJwAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T11:32:01.804Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "ProjetoLoja\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-09-03T10:45:47.748Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\appsettings.json",
+              "RelativeDocumentMoniker": "ProjetoLoja\\appsettings.json",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\appsettings.json",
+              "RelativeToolTip": "ProjetoLoja\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-27T10:31:35.442Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Produto.cs",
+              "DocumentMoniker": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Models\\Produto.cs",
+              "RelativeDocumentMoniker": "ProjetoLoja\\Models\\Produto.cs",
+              "ToolTip": "C:\\Users\\Nascimento\\OneDrive\\\u00C1rea de Trabalho\\ProjetoLoja-main\\ProjetoLoja\\Models\\Produto.cs",
+              "RelativeToolTip": "ProjetoLoja\\Models\\Produto.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAgwAIAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-20T10:40:34.087Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
